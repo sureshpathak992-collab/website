@@ -1,4 +1,4 @@
-# Advocate Suresh Prasad Pathak — Website
+# Advocate Suresh Pathak — Website
 
 Simple bilingual (Hindi default / English toggle) static website for GitHub Pages.
 
